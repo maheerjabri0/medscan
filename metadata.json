@@ -1,0 +1,6 @@
+{
+  "name": "MedScan AI",
+  "description": "Educational and research prototype for chest X-ray disease detection, image validation, Grad-CAM explainability, and scan record management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
