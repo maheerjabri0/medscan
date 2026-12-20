@@ -2,7 +2,7 @@ services:
   - type: web
     name: medscan-ai-backend
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm install && npm run build
     startCommand: npx tsx server.ts
     healthCheckPath: /api/health
@@ -17,7 +17,5 @@ services:
         sync: false
       - key: GEMINI_API_KEY
         sync: false
-    disk:
-      name: medscan-data
-      mountPath: /opt/render/project/src/data
-      sizeGB: 1
+    # Note: Free plan uses ephemeral storage (data resets on restart/redeploy).
+    # For permanent SQLite storage, switch plan to "starter" and add a disk mounted at /opt/render/project/src/data.
